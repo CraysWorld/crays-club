@@ -1,37 +1,18 @@
-# Crays Club static Vercel export
+# CRAYS Club — retained static website source
 
-This project is the static Crays Clubs page prepared for Vercel.
+**Current operating environment — 24 November 2026:** CRAYS development, builds, testing, previews and server operation use AWS. Vercel, Neon and XXL references in older captures describe historical environments. This hosting status does not claim completion of every product flow. [Current AWS and source guidance](https://github.com/CraysWorld/.github/blob/main/docs/aws-operating-status.md).
 
-## Start Here For Future Codex Chats
+This repository preserves the original Club static website, routes, public assets and scripts. The later shared Next.js application is preserved in [crays-platform/apps/web](https://github.com/CraysWorld/crays-platform/tree/main/apps/web). The current shared Member release assembly is in the private [crays-web](https://github.com/CraysWorld/crays-web) repository.
 
-Read `00_CRAYS_WEBSITE_GUIDELINE_READ_FIRST.md` first, then `00_CRAYS_CI_GUIDELINES_READ_FIRST.md`, then the latest `CRAYSCLUB_HANDOVER_*.md`.
+## Source navigation
 
-The guideline files contain the current Crays ecosystem website direction, color cautions, typography, UX rules, page-specific notes, QA checklist and deployment rule.
+- `index.html`, route directories and language directories: retained static site.
+- `assets/`: original public website assets.
+- `api/` and `scripts/`: retained API/capture code.
+- `package.json` and `package-lock.json`: original package records.
 
-## Pages
+## Development and publication
 
-- `/`
-- `/legal/imprint`
-- `/legal/privacy-policy`
+Use the existing authorised AWS development/build and release process. Older Vercel exports and `vercel.json` describe source history, not the current hosting target. Do not import this snapshot into Vercel as a new deployment or replace the selected current Club/Member release with this static capture.
 
-## Deploy on Vercel
-
-Import this folder into Vercel and use:
-
-- Framework preset: Other
-- Build command: leave empty
-- Output directory: `.`
-
-The Crays Clubs homepage uses a custom static layout and local lifestyle imagery in `assets/crays-club/`.
-
-## Refresh the old mirror
-
-Run:
-
-```bash
-node scripts/mirror-craysclub.mjs
-```
-
-## Important
-
-The current homepage is no longer a raw Webflow mirror. It is a finished Crays Clubs-focused static page using only club, hospitality, Berlin, membership, community and in-venue technology content.
+The original `node scripts/mirror-craysclub.mjs` command is a capture operation, not deployment or evidence of the latest source. Preserve newer code, assets, account entry paths and the existing shared Member authentication. This documentation update did not run the mirror, build or publish a website.
