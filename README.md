@@ -1,7 +1,5 @@
 # CRAYS Club — retained static website source
 
-**Current operating environment — 24 November 2026:** CRAYS development, builds, testing, previews and server operation use AWS. Vercel, Neon and XXL references in older captures describe historical environments. This hosting status does not claim completion of every product flow. [Current AWS and source guidance](https://github.com/CraysWorld/.github/blob/main/docs/aws-operating-status.md).
-
 This repository preserves the original Club static website, routes, public assets and scripts. The later shared Next.js application is preserved in [crays-platform/apps/web](https://github.com/CraysWorld/crays-platform/tree/main/apps/web). The current shared Member release assembly is in the private [crays-web](https://github.com/CraysWorld/crays-web) repository.
 
 ## Source navigation
