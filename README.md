@@ -1,6 +1,8 @@
-# CRAYS Club — retained static website source
+# CRAYS Club
 
-This repository preserves the original Club static website, routes, public assets and scripts. The later shared Next.js application is preserved in [crays-platform/apps/web](https://github.com/CraysWorld/crays-platform/tree/main/apps/web). The current shared Member release assembly is in the private [crays-web](https://github.com/CraysWorld/crays-web) repository.
+CRAYS Club brings community, hospitality and member experiences together. This repository contains the Club website's original pages, navigation, language versions and public assets.
+
+The shared Member application is developed in [crays-platform/apps/web](https://github.com/CraysWorld/crays-platform/tree/main/apps/web). Its web release composition is maintained in the private [crays-web](https://github.com/CraysWorld/crays-web) repository.
 
 ## Source navigation
 
